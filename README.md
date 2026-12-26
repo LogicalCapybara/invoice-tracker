@@ -54,6 +54,8 @@ It isn't tax advice.
 
 I set the requirements, directed AI coding agents to build it, and tested the results.
 
+The tool opens with a short intro. On Windows, press any key to skip it. Set `NO_BANNER=1` to turn it off.
+
 ## License
 
 Copyright (c) 2026 James Stewart (DevSlade). All rights reserved. You're welcome to read it and try it, but not to reuse or sell it. See [LICENSE](LICENSE).
