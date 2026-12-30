@@ -1,4 +1,4 @@
-# Copyright (c) 2026 James Stewart (DevSlade). All rights reserved. See LICENSE.
+# Copyright (c) 2026 James Stewart (LogicalCapybara). All rights reserved. See LICENSE.
 """Builds invoice-tracker.xlsx with made-up customers."""
 from datetime import date, timedelta
 from pathlib import Path
